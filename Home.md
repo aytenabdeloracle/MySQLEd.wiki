@@ -1,5 +1,4 @@
-#MySQL in Education 
-# **Empowering the Next Generation of Data-Driven Innovators**
+# ** MySQL in Education  - Empowering the Next Generation of Data-Driven Innovators**
 
 ---
 
