@@ -74,17 +74,44 @@ MySQL is:
 - **SQL for Data Analysis** — querying, aggregations, joins.  
 - Advanced topics — indexing, optimization, stored procedures.  
 
+---
+
 ### 🌐 Online Learning Materials
-- [📖 MySQL Documentation](https://dev.mysql.com/doc/)  
+- [📖 Official MySQL Documentation](https://dev.mysql.com/doc/)  
+- **MySQL Explorer training** (Oracle University):  
+  [MySQL Explorer Learning Path](https://mylearn.oracle.com/ou/learning-path/mysql-explorer/79674)  
+- **HeatWave Explorer training** (Oracle University):  
+  [HeatWave Explorer Learning Path](https://mylearn.oracle.com/ou/learning-path/heatwave-explorer/100210)  
+
+---
 
 ### 🎓 Oracle Academy Resources
 - MySQL curriculum & certifications.  
 - Workshops for educators.  
 
-### 🎥 Videos & Blogs
-- Community-led how-to workshops.  
+---
+
+### 🎥 Videos, Blogs & Podcasts
+- [📺 MySQL Short Videos Channel](https://www.youtube.com/playlist?list=PLWx5a9Tn2EvG4C90YFJ9eU61IpALeE0SN)  
+- [📺 MySQL 101 for Beginners Channel](https://www.youtube.com/playlist?list=PLWx5a9Tn2EvHIXXPPWnYxW7oB3tHQwMk_)  
+- [📺 Official MySQL YouTube Channel](https://www.youtube.com/@mysql)  
+- [📝 Official MySQL Blog](https://blogs.oracle.com/mysql/)  
+- [🎙️ Inside MySQL: Sakila Speaks Podcast](https://insidemysql.libsyn.com/)  
 - Recordings of past MySQL education events.  
 - Blogs from Oracle engineers.  
+
+---
+
+### 🌍 Community & Social Media
+- **X/Twitter:** [@mysql_community](https://x.com/mysql_community)  
+- **Mastodon:** [MySQL_Community on Fosstodon](https://fosstodon.org/@MySQL_Community)  
+- **LinkedIn Group:** [MySQL Community](https://www.linkedin.com/groups/60715/)  
+
+---
+
+### 📑 Slides & Presentations
+- [SpeakerDeck – lefred](https://speakerdeck.com/lefred)  
+- [SpeakerDeck – boyzoid](https://speakerdeck.com/boyzoid)  
 
 ---
 
